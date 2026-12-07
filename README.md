@@ -5,7 +5,7 @@ Engineering write-ups for products and systems I built. Code for client and priv
 | Case study | Status & Type | Stack |
 |---|---|---|
 | [4G Phone Store](./4g-phone-store) | Client work — Live in production | Next.js · Supabase · Vercel |
-| [Systemy](./systemy) | Co-founder — Pre-launch SaaS | TypeScript · Next.js · Postgres RLS · Workers · Capacitor |
+| [Systemy](./systemy) | Co-founder — Pre-launch web app | TypeScript · Next.js · Postgres RLS · Workers |
 | [LifeTrack AI](./lifetrack-ai) | Product — Pre-release Android + edge AI gateway | Kotlin · Jetpack Compose · SQLDelight · Cloudflare Workers · Next.js |
 | [NAVA](./nava) | Client work — In Development | Next.js 16 · React 19 · TypeScript · Prisma 7 · Postgres 16 · Tailwind v4 |
 | [Noor (نور · Minimalist Quran)](./noor) | Native Android app — Shipped APK build | Kotlin · Android Views · Zero runtime deps |
