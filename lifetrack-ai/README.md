@@ -26,7 +26,7 @@ Captured from the build installed on a phone over `adb` — not a simulator, not
 
 | | | | |
 |---|---|---|---|
-| ![Sleep](./screenshots/lifetrack-app-sleep.png) | ![Home](./screenshots/lifetrack-app-home.png) | ![Stats](./screenshots/lifetrack-app-statistics.png) | ![Hub](./screenshots/lifetrack-app-hub.png) |
+| ![Sleep](../screenshots/lifetrack-app-sleep.png) | ![Home](../screenshots/lifetrack-app-home.png) | ![Stats](../screenshots/lifetrack-app-statistics.png) | ![Hub](../screenshots/lifetrack-app-hub.png) |
 | Sleep entry: a 24-hour dial you drag, with the computed duration on the dial | Home: today's focus, quick actions, and the AI gate stated plainly | Statistics: score, volume and streaks from real logged workouts | The hub: every module behind one shelf |
 
 The AI panel shows as locked because the subscription on this device has expired. That is the honest
@@ -39,14 +39,14 @@ behind a silent failure.
 The owner console, running locally against its own Worker and a local D1 database with the project's
 migrations applied.
 
-![Overview](./screenshots/lifetrack-overview.png)
+![Overview](../screenshots/lifetrack-overview.png)
 
 | | |
 |---|---|
-| ![Prompts](./screenshots/lifetrack-prompts.png) | ![Plans](./screenshots/lifetrack-plans.png) |
+| ![Prompts](../screenshots/lifetrack-prompts.png) | ![Plans](../screenshots/lifetrack-plans.png) |
 | Prompt registry: immutable versions, canary label, rollout and rollback, with an audit log of who moved what | Plan and entitlement configuration |
 
-![Gateway config](./screenshots/lifetrack-config.png)
+![Gateway config](../screenshots/lifetrack-config.png)
 
 
 ## Decisions worth reading

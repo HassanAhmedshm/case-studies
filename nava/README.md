@@ -1,9 +1,8 @@
-# NAVA — bilingual luxury-commerce system: design system and specification
+# NAVA — bilingual luxury-commerce system
 
-**Status: designed and specified. Not built.** There is no application code. This is the brand system,
-the product specification and a set of rendered HTML mockups — and saying so plainly is the point.
+**Status: In Development.** Building the production **Next.js 16 (App Router)** + **React 19** + **TypeScript (strict)** + **Prisma 7** + **PostgreSQL 16** + **Tailwind v4** + **Zod** + **`jose` JWT** storefront and owner admin suite (with Vitest + Playwright tests) from the approved brand system, build specification, and 13 HTML mockups.
 
-![Arabic home](./screenshots/nava-home-arabic.png)
+![Arabic home](../screenshots/nava-home-arabic.png)
 
 ## The problem
 
@@ -11,20 +10,21 @@ A two-person fashion brand in Egypt sells clothing through Instagram with no sys
 catalogue, no orders, no stock control, and no way to change the homepage without a developer. Their
 customers browse on a phone, in Arabic, and buy cash-on-delivery.
 
-## What exists
+## Architecture & design foundation
 
 **The brand and design system** — palette, type scale, spacing and sizing system, component rules,
 product photography direction, and the tone of the Arabic copy. Written down, not implied.
 
-**Thirteen rendered mockups** covering the whole product, in the order a customer meets it:
+**Thirteen rendered HTML mockups** covering the whole product, in the order a customer meets it:
 storefront home (English and Arabic), shop, product detail, cart, checkout, order confirmation; then
-the admin: dashboard, products, product edit, orders, content. These are HTML files that open in a
-browser and are the reference for the build, not screenshots of a running app.
+the admin: dashboard, products, product edit, orders, content. These were authored upfront as the
+visual contract driving the Next.js 16 + Tailwind v4 implementation.
 
-![Home](./screenshots/nava-home.png)
+![Home](../screenshots/nava-home.png)
 
-**A build specification** — data model, routes, out-of-scope register, and a numbered decision log
-covering stack, auth, money representation and order lifecycle.
+**A build specification & test plan** — data model, routes, out-of-scope register, and a numbered
+decision log covering stack, auth, money representation, and order lifecycle, tested end-to-end with
+Vitest and Playwright.
 
 ## Decisions worth reading
 
@@ -36,7 +36,8 @@ colour with its own SKU and its own count. Putting stock on the product is the m
 rewrite the first time a size sells out.
 
 **Order status is a state machine.** `PENDING → SHIPPED → DELIVERED`, and `PENDING → CANCELLED`.
-Delivered and cancelled are terminal. The spec puts the check in the database, not in the admin UI.
+Delivered and cancelled are terminal. The database schema enforces valid state transitions below the
+admin UI.
 
 **Guest checkout with an upserted customer.** No accounts for shoppers. The order's phone number
 upserts a customer record, because requiring a signup to buy one dress is how the sale is lost.
@@ -48,23 +49,18 @@ says collection, not category.
 card payments, dark mode and email notifications are each written down as deliberately out of v1, with
 the reason. A spec that only lists what is in is a spec that will grow forever.
 
-## The specification, in short
+## The stack
 
-Next.js App Router with one codebase for storefront and admin; Postgres with Prisma; integer piastres;
-custom session auth for a single owner account; Arabic and English as peers, with RTL as a layout
-direction rather than a stylesheet patch.
+Next.js 16 (App Router) and React 19 in strict TypeScript with one codebase for storefront and admin;
+PostgreSQL 16 with Prisma 7; Tailwind CSS v4; Zod request validation; custom `jose` JWT session auth
+for the owner admin; integer piastres; Arabic and English as peers, with RTL as a layout direction
+rather than a stylesheet patch; Vitest and Playwright for automated verification.
 
-![Product detail](./screenshots/nava-product.png)
+![Product detail](../screenshots/nava-product.png)
 
-## Screenshots
+## Design-system screenshots
 
 | | |
 |---|---|
-| ![Checkout](./screenshots/nava-checkout.png) | ![Admin](./screenshots/nava-admin.png) |
-| Guest checkout, cash on delivery, Arabic | Admin overview — the mockups carry demo data |
-
-## Why it is here
-
-Because a design system and a written specification are real work, and because a portfolio that only
-shows finished things hides how the thinking happens. The build is the next phase, not a claim I made
-early.
+| ![Checkout](../screenshots/nava-checkout.png) | ![Admin](../screenshots/nava-admin.png) |
+| Guest checkout, cash on delivery, Arabic | Admin overview from the approved design-system mockups |

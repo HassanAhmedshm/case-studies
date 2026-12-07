@@ -21,9 +21,9 @@ whole catalogue.
 
 ## Screenshots
 
-![Home](./screenshots/4g-home.png)
+![Home](../screenshots/4g-home.png)
 
-![Product page](./screenshots/4g-product.png)
+![Product page](../screenshots/4g-product.png)
 
 The product page is the whole design in one screen: variants with their own prices, stock state,
 and a single red action that opens a pre-filled WhatsApp order.

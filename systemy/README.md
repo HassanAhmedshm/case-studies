@@ -1,6 +1,7 @@
 # Systemy — offline-first shop management for Egyptian micro-merchants
 
-**Role:** Co-founder, and the main author of the current build — 153 of 184 commits between
+**Status:** Pre-launch (reviewed drafts and deployment gates documented below)
+**Role:** Co-founder & Lead Full-Stack Engineer — 153 of 184 commits between
 September and November 2026.
 **Stack:** TypeScript · Next.js · PostgreSQL (RLS) · Cloudflare Workers · Capacitor/Android ·
 Tailwind v4 · shadcn · Vitest
@@ -31,14 +32,14 @@ local Worker — with transactions recorded through the UI rather than painted i
 
 | | |
 |---|---|
-| ![Home](./screenshots/systemy-home.png) | ![Reports](./screenshots/systemy-reports.png) |
+| ![Home](../screenshots/systemy-home.png) | ![Reports](../screenshots/systemy-reports.png) |
 | Daily home: sales net of expenses, trial state, plan | Reports: period filter, net, sales/expense bars |
-| ![Day close](./screenshots/systemy-day-close.png) | ![Records](./screenshots/systemy-records.png) |
+| ![Day close](../screenshots/systemy-day-close.png) | ![Records](../screenshots/systemy-records.png) |
 | Cash-drawer close, broken down per payment method | The ledger: sales, expenses, customers, in one stream |
-| ![Arabic](./screenshots/systemy-home-arabic.png) | ![Phone](./screenshots/systemy-phone.png) |
+| ![Arabic](../screenshots/systemy-home-arabic.png) | ![Phone](../screenshots/systemy-phone.png) |
 | Same screen in Arabic — the layout mirrors, it is not a translation overlay | Phone width is the primary target, not an afterthought |
 
-![Landing](./screenshots/systemy-landing-arabic.png)
+![Landing](../screenshots/systemy-landing-arabic.png)
 
 
 ## Decisions worth reading
